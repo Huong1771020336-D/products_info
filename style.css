@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 10px;
+}
+
+/* ===== IMAGE ===== */
+.image-box {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  display: block;
+}
+
+/* ===== OVERLAY CHUẨN (THEO ẢNH 3) ===== */
+.overlay {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+
+  width: 72%;              /* 🔥 SỬA TRỌNG ĐIỂM */
+  background: rgba(0,0,0,0.65);
+  color: #fff;
+
+  padding: 12px 14px;
+  border-radius: 14px;
+
+  font-size: 14px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.overlay .name {
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.overlay .muted {
+  opacity: .85;
+  margin-top: 4px;
+}
+
+/* ===== ACTION ===== */
+.actions {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.download-btn {
+  background: #ffd400;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.search-box {
+  margin: 16px 0;
+}
+
+.search-box input {
+  width: 100%;
+  max-width: 360px;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #ffd400;
+}
